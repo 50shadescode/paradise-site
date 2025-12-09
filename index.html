@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paradise</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">Paradise Beach Restaurant</div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#explore">Explore</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Booking</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#vibe">Vibe</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn ghost">Sign in</button>
+        <a href="#booking" class="btn primary">Book now</a>
+
+        <!-- THEME TOGGLE -->
+        <button class="btn ghost" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+          <span class="tiny" id="themeLabel">Dark</span>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+
+      <div class="hero-grid">
+        <!-- Left -->
+        <div class="hero-text">
+          <p class="eyebrow">WELCOME TO</p>
+
+          <h1 class="hero-title">Paradise Beach Restaurant</h1>
+
+          <h2 class="hero-subtitle">
+            Escape the ordinary. <span>Step into your calm.</span>
+          </h2>
+
+          <p class="subtext">
+            Paradise Beach Restaurant is your premium, welcoming beachfront space for unforgettable
+            moments — crafted for comfort, taste, and vibe.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#explore" class="btn primary">Explore Paradise</a>
+            <a href="#gallery" class="btn ghost">View Gallery</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="value">50+</div>
+              <div class="label">Daily experiences</div>
+            </div>
+            <div class="stat">
+              <div class="value">4.9</div>
+              <div class="label">5-star reviews</div>
+            </div>
+            <div class="stat">
+              <div class="value">&lt; 2 mins</div>
+              <div class="label">Avg. response</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="hero-media">
+          <img
+            src="images/gallery/venue-entrance.jpg"
+            alt="Paradise Beach Restaurant entrance"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="explore" class="features">
+      <h2>Why Paradise Beach Restaurant</h2>
+
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon-box">✨</div>
+          <h3>Elegant Atmosphere</h3>
+          <p>A dreamy, premium setting designed for comfort and style.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-box">🍹</div>
+          <h3>Curated Experiences</h3>
+          <p>Food, drinks, music, and moments built around you.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon-box">📅</div>
+          <h3>Easy Booking</h3>
+          <p>Reserve in seconds with a clean, guided flow.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- MENU -->
+    <section id="menu" class="section">
+      <h2>Menu Highlights</h2>
+      <p class="section-subtext">
+        A taste of what Paradise Beach Restaurant serves. Full menu coming soon.
+      </p>
+
+      <div class="menu-grid">
+
+        <article class="menu-item">
+          <img src="images/gallery/ugali-beef.jpg" alt="Ugali and Beef Stew" loading="lazy">
+          <div class="menu-body">
+            <h3>Ugali & Beef Stew</h3>
+            <p>Traditional comfort with rich, slow-cooked beef.</p>
+            <div class="menu-meta">
+              <span class="price">KES —</span>
+              <a href="#booking" class="btn ghost small">Book a table</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/gallery/chips-masala.jpg" alt="Chips Masala" loading="lazy">
+          <div class="menu-body">
+            <h3>Chips Masala</h3>
+            <p>Crispy fries tossed in spicy masala sauce.</p>
+            <div class="menu-meta">
+              <span class="price">KES —</span>
+              <a href="#booking" class="btn ghost small">Book a table</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/gallery/beef-bites.jpg" alt="Beef Bites" loading="lazy">
+          <div class="menu-body">
+            <h3>Beef Bites</h3>
+            <p>Juicy, bite-sized beef with a light char.</p>
+            <div class="menu-meta">
+              <span class="price">KES —</span>
+              <a href="#booking" class="btn ghost small">Book a table</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/gallery/mixed-grill.jpg" alt="Mixed Grill" loading="lazy">
+          <div class="menu-body">
+            <h3>Mixed Grill</h3>
+            <p>A flavorful mix of grilled meats and sides.</p>
+            <div class="menu-meta">
+              <span class="price">KES —</span>
+              <a href="#booking" class="btn ghost small">Book a table</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/gallery/half-grilled-chicken-ugali-chips.jpg" alt="Half grilled chicken with ugali and chips" loading="lazy">
+          <div class="menu-body">
+            <h3>1/2 Grilled Chicken (Ugali/Chips)</h3>
+            <p>Char-grilled chicken served with ugali, chips, and fresh kachumbari.</p>
+            <div class="menu-meta">
+              <span class="price">KES 1,200</span>
+              <a href="#booking" class="btn ghost small">Book a table</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+  <img src="images/gallery/grilled-fish.jpg" alt="Grilled fish" loading="lazy">
+  <div class="menu-body">
+    <h3>Grilled Fish</h3>
+    <p>Fresh, perfectly grilled fish served with your choice of sides.</p>
+    <div class="menu-meta">
+      <span class="price">KES 1,500</span>
+      <a href="#booking" class="btn ghost small">Book a table</a>
+    </div>
+  </div>
+</article>
+
+      </div>
+    </section>
+
+
+    <!-- BOOKING -->
+    <section id="booking" class="section">
+      <h2>Booking</h2>
+      <p class="section-subtext">
+        Reserve your spot in seconds with a simple guided flow.
+      </p>
+
+      <div class="booking">
+        <div class="stepper" id="stepper">
+          <div class="step active" data-step="1">
+            <div class="dot">1</div>
+            <div class="label">Details</div>
+          </div>
+          <div class="line"></div>
+          <div class="step" data-step="2">
+            <div class="dot">2</div>
+            <div class="label">Your Info</div>
+          </div>
+          <div class="line"></div>
+          <div class="step" data-step="3">
+            <div class="dot">3</div>
+            <div class="label">Confirm</div>
+          </div>
+        </div>
+
+        <div class="booking-grid">
+          <div class="booking-card">
+
+            <!-- STEP 1 -->
+            <form class="booking-step active" id="step-1">
+              <h3>Book your experience</h3>
+
+              <label class="field">
+                <span>Service</span>
+                <select id="service">
+                  <option value="Table Reservation">Table Reservation</option>
+                  <option value="Private Lounge">Private Lounge</option>
+                  <option value="Event Night">Event Night</option>
+                </select>
+              </label>
+
+              <div class="two">
+                <label class="field">
+                  <span>Date</span>
+                  <input id="date" type="date" required />
+                </label>
+
+                <label class="field">
+                  <span>Time</span>
+                  <input id="time" type="time" required />
+                </label>
+              </div>
+
+              <div class="two">
+                <label class="field">
+                  <span>Guests</span>
+                  <input id="guests" type="number" min="1" max="20" value="2" required />
+                </label>
+
+                <label class="field">
+                  <span>Preference</span>
+                  <select id="preference">
+                    <option value="No preference">No preference</option>
+                    <option value="Indoor">Indoor</option>
+                    <option value="Outdoor">Outdoor</option>
+                    <option value="Near music">Near music</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="actions">
+                <button type="button" class="btn primary" id="to-step-2">
+                  Continue
+                </button>
+              </div>
+            </form>
+
+            <!-- STEP 2 -->
+            <form class="booking-step" id="step-2">
+              <h3>Your details</h3>
+
+              <label class="field">
+                <span>Full name</span>
+                <input id="name" type="text" placeholder="e.g. Marvin Doe" required />
+              </label>
+
+              <label class="field">
+                <span>Phone</span>
+                <input id="phone" type="tel" placeholder="+254..." required />
+              </label>
+
+              <label class="field">
+                <span>Email (optional)</span>
+                <input id="email" type="email" placeholder="you@email.com" />
+              </label>
+
+              <label class="field">
+                <span>Special requests (optional)</span>
+                <textarea id="requests" rows="3" placeholder="Birthday, window seat, allergies..."></textarea>
+              </label>
+
+              <div class="actions between">
+                <button type="button" class="btn ghost" id="back-to-1">
+                  Back
+                </button>
+                <button type="button" class="btn primary" id="to-step-3">
+                  Review booking
+                </button>
+              </div>
+            </form>
+
+            <!-- STEP 3 -->
+            <div class="booking-step" id="step-3">
+              <h3>Confirm your booking</h3>
+
+              <div class="summary" id="summary"></div>
+
+              <div class="actions between">
+                <button type="button" class="btn ghost" id="back-to-2">
+                  Back
+                </button>
+                <button type="button" class="btn primary" id="confirm-booking">
+                  Confirm booking
+                </button>
+              </div>
+
+              <p class="tiny muted" id="success-msg" style="display:none;">
+                ✅ Booking confirmed! We’ll contact you shortly.
+              </p>
+            </div>
+
+          </div>
+
+          <aside class="booking-card summary-card">
+            <h3>Your booking</h3>
+            <div class="summary" id="live-summary">
+              Select your details to see a summary here.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <p class="section-subtext">
+    Food highlights now — ambience and events coming soon.
+  </p>
+
+  <div class="gallery-grid">
+    <figure class="gallery-tile wide">
+      <img src="images/gallery/ugali-beef.jpg" alt="Ugali and beef stew" loading="lazy" />
+      <figcaption>Ugali & Beef Stew</figcaption>
+    </figure>
+
+    <figure class="gallery-tile">
+      <img src="images/gallery/chips-masala.jpg" alt="Chips masala" loading="lazy" />
+      <figcaption>Chips Masala</figcaption>
+    </figure>
+
+    <figure class="gallery-tile">
+      <img src="images/gallery/beef-bites.jpg" alt="Beef bites" loading="lazy" />
+      <figcaption>Beef Bites</figcaption>
+    </figure>
+
+    <figure class="gallery-tile">
+      <img src="images/gallery/mixed-grill.jpg" alt="Mixed grill" loading="lazy" />
+      <figcaption>Mixed Grill</figcaption>
+    </figure>
+
+    <figure class="gallery-tile">
+      <img src="images/gallery/half-grilled-chicken-ugali-chips.jpg" alt="Half grilled chicken with ugali and chips" loading="lazy" />
+      <figcaption>1/2 Grilled Chicken (Ugali/Chips)</figcaption>
+    </figure>
+
+    <figure class="gallery-tile">
+      <img src="images/gallery/grilled-fish.jpg" alt="Grilled fish" loading="lazy" />
+      <figcaption>Grilled Fish</figcaption>
+    </figure>
+
+    <!-- ✅ NEW JUICE PHOTO -->
+    <figure class="gallery-tile">
+      <img src="images/gallery/juice.jpg" alt="Fresh Juice at Paradise Beach Restaurant" loading="lazy" />
+      <figcaption>Fresh Juice</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section">
+      <h2>What Guests Say</h2>
+      <p class="section-subtext">
+        Real reviews from people who’ve experienced Paradise Beach Restaurant. (Coming soon.)
+      </p>
+
+      <div class="reviews-skeleton">
+        <div class="review-card"></div>
+        <div class="review-card"></div>
+        <div class="review-card"></div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact & Location</h2>
+      <p class="section-subtext">
+        Have a question or want to book quickly? Chat with us on WhatsApp.
+      </p>
+
+      <div class="contact-skeleton">
+
+        <div class="contact-card">
+          <h3>Get in touch</h3>
+
+          <p class="muted" style="margin-top:6px;">
+            Phone / WhatsApp
+          </p>
+          <p style="font-size:18px; margin:6px 0 14px;">
+            +254 708 595807
+          </p>
+
+          <a
+            class="btn primary"
+            href="https://wa.me/254708595807?text=Hello%20Paradise%2C%20I%20have%20an%20inquiry."
+            target="_blank"
+            rel="noopener"
+            style="display:inline-flex; align-items:center; gap:8px; text-decoration:none;"
+          >
+            Chat on WhatsApp
+          </a>
+
+          <p class="tiny muted" style="margin-top:10px;">
+            We typically reply in a few minutes.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Send an inquiry</h3>
+          <p class="tiny muted" style="margin-top:-4px;">
+            We reply fast on WhatsApp.
+          </p>
+
+          <form id="contactForm" class="contact-form">
+            <label class="field">
+              <span>Your name</span>
+              <input id="cName" type="text" placeholder="e.g. Marvin" required />
+            </label>
+
+            <label class="field">
+              <span>Phone (optional)</span>
+              <input id="cPhone" type="tel" placeholder="+254..." />
+            </label>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea id="cMessage" rows="4" placeholder="Hi Paradise, I’d like to ask about..." required></textarea>
+            </label>
+
+            <div class="actions">
+              <button type="submit" class="btn primary">
+                Send on WhatsApp
+              </button>
+            </div>
+
+            <p class="tiny muted" id="contactSuccess" style="display:none; margin-top:8px;">
+              ✅ Opening WhatsApp…
+            </p>
+          </form>
+        </div>
+
+        <div class="contact-card map">
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.31502352535!2d39.752451196789565!3d-3.9553457999999813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18400935b4291f43%3A0x4e45b947e2640cf3!2sCopa%20cabban%20Beach%20Bar%20%26%20Restaurant!5e0!3m2!1sen!2ske!4v1765102540073!5m2!1sen!2ske"
+              title="Paradise Beach Restaurant Location Map"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <p class="tiny muted" style="margin-top:10px;">
+            Tap the map for directions.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Paradise Beach Restaurant. All rights reserved.</div>
+
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#booking">Booking</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#vibe">Vibe</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <img id="lightboxImg" src="" alt="Expanded gallery item" />
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">›</button>
+
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
